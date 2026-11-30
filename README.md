@@ -1,3 +1,3 @@
-![Object Pooling](./Diagrams/VFX_ObjectPooling.svg)
+![Object Pooling](./Diagram/VFX_ObjectPooling.svg)
 
-![Observer Pattern](./Diagrams/VFX_Observer.svg)
+![Observer Pattern](./Diagram/VFX_Observer.svg)
